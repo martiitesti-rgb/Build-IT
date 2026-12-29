@@ -1,9 +1,9 @@
 spring.application.name=backend
 
 #Database
-spring.datasource.url=jdbc:postgresql://aws-0-eu-west-1.pooler.supabase.com:6543/postgres?sslmode=require&prepareThreshold=0
-spring.datasource.username=postgres.vbqhghxdygeqnzliaqcq
-spring.datasource.password=...
+spring.datasource.url=jdbc:postgresql://YOUR_HOST:6543/postgres?sslmode=require&prepareThreshold=0
+spring.datasource.username=YOUR_USERNAME
+spring.datasource.password=YOUR_PASSWORD
 
 # JPA
 spring.jpa.hibernate.ddl-auto=update
